@@ -1,0 +1,25 @@
+# Python
+backend/.venv/
+backend/.env
+backend/__pycache__/
+backend/**/__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+frontend/src/**/*.js
+
+# Runtime data
+data/pdfs/
+*.log
+
+# Editor / tooling
+.claude/
+.vscode/
+.idea/
+**/.DS_Store
+
+# Misc
+tab crash.png
